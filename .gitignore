@@ -1,0 +1,66 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.*.local
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+.netrwhist
+
+# OS
+Thumbs.db
+.DS_Store
+ehthumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.cache/
+.turbo/
+coverage/
+
+# Temporary files
+*.tmp
+*.bak
+.temp/
+.tmp/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+mongodb/
+
+# OS specific
+.vscode-server/
+
+# Root level ignores
+server.log
