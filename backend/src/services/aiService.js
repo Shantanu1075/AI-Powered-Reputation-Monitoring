@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
 const apiKey = process.env.GEMINI_API_KEY;
-console.log(`🔑 Gemini API Key loaded: ${apiKey ? "✅ YES" : "❌ NO"}`);
+// console.log(`🔑 Gemini API Key loaded: ${apiKey ? "✅ YES" : "❌ NO"}`);
 const genAI = apiKey ? new GoogleGenerativeAI(apiKey) : null;
 
 // Utility: Clean JSON response from Gemini (removes markdown code blocks)

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'AI Reputation Manager',
+  title: 'AI-Powered Reputation Monitoring',
   description: 'Analyze business reputation from Google reviews with AI.',
 };
 

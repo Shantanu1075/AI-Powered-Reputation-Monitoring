@@ -17,8 +17,8 @@ export const connectDatabase = async () => {
       connectTimeoutMS: DEFAULT_TIMEOUT_MS,
       serverSelectionTimeoutMS: DEFAULT_TIMEOUT_MS,
     });
-    console.log("✅ MongoDB connected");
+    console.log("MongoDB connected");
   } catch (error) {
-    console.warn(`⚠️  MongoDB connection failed: ${error.message}. Running in demo mode.`);
+    console.warn(`MongoDB connection failed: ${error.message}. Running in demo mode.`);
   }
 };

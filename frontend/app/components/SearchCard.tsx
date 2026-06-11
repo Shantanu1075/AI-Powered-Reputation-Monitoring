@@ -22,7 +22,7 @@ export default function SearchCard({
   return (
     <div className="rounded-[12px] border border-[#E5E7EB] bg-white px-6 py-5 shadow-sm">
       <div className="space-y-2">
-        <h1 className="text-[18px] font-medium text-slate-900">AI reputation manager</h1>
+        <h1 className="text-[18px] font-medium text-slate-900">AI-Powered Reputation Monitoring</h1>
         <p className="text-[13px] text-slate-500">
           Search any business to analyze Google reviews with AI
         </p>
